@@ -27,8 +27,8 @@ This repository serves as the central hub for all practical work (TP / *Travaux 
 | :--- | :--- | :--- | :--- | :--- |
 | **TP1** | PyTorch Fundamentals | Tensor Operations, GPU Acceleration, Vectorization, Random Seeds | ✅ Completed | [Open In Colab](https://colab.research.google.com/drive/1tKk1NfMRQMLZ61ha2yRCUVI7Pd1slD0g) |
 | **TP2** | Deep Neural Networks from Scratch | Forward & Backward Propagation, ReLU/Leaky ReLU/Sigmoid, Weight Initialization, Autograd Verification, Hyperparameter Tuning ($97.58\%$ Test Acc), Error Analysis | ✅ Completed | [Activity](https://colab.research.google.com/drive/1PaszXRkzVmRE3aYFdNvijv-ABia0xKbi) <br> [Assignment](https://colab.research.google.com/drive/18Igtf2hTJpfF0voG8411XvuoU2qw8ZzL) |
-| **TP3** | Initialization & Regularization | Zero/Random/He Initialization (`kaiming_normal_`), L2 Regularization (`weight_decay`), Inverted Dropout (`nn.Dropout`), Moons & Multi-Class Spirals (100% Test Acc) | ✅ Completed | [Open In Colab](#) |
-| **TP4** | Optimization | Zero/Random/He Initialization (`kaiming_normal_`), L2 Regularization (`weight_decay`), Inverted Dropout (`nn.Dropout`), Moons & Multi-Class Spirals (100% Test Acc) | ✅ Completed | [Open In Colab](#) |
+| **TP3** | Initialization & Regularization | Zero/Random/He Initialization (`kaiming_normal_`), L2 Regularization (`weight_decay`), Inverted Dropout (`nn.Dropout`), Moons & Multi-Class Spirals (100% Test Acc) | ✅ Completed | [Open In Colab](https://colab.research.google.com/drive/1WtwYtGpqRYRE4W96n3K2YMxOR9HYjpk7) |
+| **TP4** | Optimization | SGD, Mini-batches, Momentum, Nesterov, Adaptive Optimizers (Adagrad, RMSprop, Adam, AdamW), LR Schedules, Batch Normalization, CIFAR-10| ✅ Completed | [Open In Colab](https://colab.research.google.com/drive/1WLUAYdbB1Thk5VyVI48JO_BvNCMe85qx) |
 | **TP5** | CNNs & Inductive Bias | LeNet-5 Architecture (`Conv2d`, `MaxPool2d`), MLP vs. CNN on CIFAR-10, Translation/Shift Robustness, Random Pixel Permutation | ✅ Completed | [Open In Colab](https://colab.research.google.com/drive/1l0wrDe3IT-86ZQrzA8yEXeiKUqQacIeK#scrollTo=RPKJuhBPfVy_) |
 
 
